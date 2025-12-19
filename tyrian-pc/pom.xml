@@ -14,7 +14,7 @@
     <name>Tyrian Remake PC</name>
     <properties>
         <jna.version>5.14.0</jna.version>
-        <log4j2.version>2.22.1</log4j2.version>
+        <log4j2.version>2.25.3</log4j2.version>
         <checkstyle.skip>true</checkstyle.skip>
     </properties>
     <dependencies>
